@@ -213,7 +213,7 @@ window.CV = {
   ],
 
   skills: [
-    { group: 'No-code · IA · Automation', items: ['Claude Code', 'Codex', 'Hermes', 'Ollama', 'Notion', 'Obsidian', 'Airtable', 'Softr', 'Make', 'Claude Design', 'Excalidraw', 'Mermaid', 'API & MCP', 'GitHub', 'Cloudflare', 'WordPress'] },
+    { group: 'Stack', items: ['Claude Code', 'Codex', 'Hermes', 'Ollama', 'Notion', 'Obsidian', 'Airtable', 'Softr', 'Make', 'Claude Design', 'Excalidraw', 'Mermaid', 'API & MCP', 'GitHub', 'Cloudflare', 'WordPress'] },
     { group: 'Conception produit', items: ['Cadrage', 'User stories', 'Wireframes', 'Parcours BPMN', 'Modélisation de données (ERD)'] },
     { group: 'Stratégie éditoriale', items: ['Récit de marque', 'Ligne éditoriale', 'Relations presse', "Management d'équipe"] },
     { group: 'Production & diffusion', items: ['Social media', 'Newsletters', 'CMS', 'Adobe Suite', 'Vidéo', 'Pilotage budgétaire', 'Reporting'] }
