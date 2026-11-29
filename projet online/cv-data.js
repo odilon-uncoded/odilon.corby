@@ -213,14 +213,16 @@ window.CV = {
   ],
 
   skills: [
-    { group: 'No-code · IA · Automation', items: ['Claude Code', 'Codex', 'Notion', 'Airtable', 'Make', 'API & MCP', 'GitHub', 'Cloudflare', 'WordPress'] },
+    { group: 'No-code · IA · Automation', items: ['Claude Code', 'Codex', 'Hermes', 'Ollama', 'Notion', 'Obsidian', 'Airtable', 'Softr', 'Make', 'Claude Design', 'Excalidraw', 'Mermaid', 'API & MCP', 'GitHub', 'Cloudflare', 'WordPress'] },
+    { group: 'Conception produit', items: ['Cadrage', 'User stories', 'Wireframes', 'Parcours BPMN', 'Modélisation de données (ERD)'] },
     { group: 'Stratégie éditoriale', items: ['Récit de marque', 'Ligne éditoriale', 'Relations presse', "Management d'équipe"] },
     { group: 'Production & diffusion', items: ['Social media', 'Newsletters', 'CMS', 'Adobe Suite', 'Vidéo', 'Pilotage budgétaire', 'Reporting'] }
   ],
 
   stack: {
-    'build': ['Claude Code', 'Codex', 'GitHub', 'VS Code'],
-    'no-code': ['Notion', 'Airtable', 'Make', 'Buffer', 'Brevo'],
+    'build': ['Claude Code', 'Codex', 'Hermes', 'Ollama', 'GitHub', 'VS Code'],
+    'no-code': ['Notion', 'Obsidian', 'Airtable', 'Softr', 'Make', 'Buffer', 'Brevo'],
+    'design': ['Claude Design', 'Excalidraw', 'Mermaid'],
     'deploy': ['Cloudflare Pages', 'Cloudflare Workers', 'Firebase', 'WordPress'],
     'connect': ['API', 'MCP', 'Notion API'],
     'create': ['Adobe Suite', 'Midjourney', 'NanoBanana', 'Ableton Live']
@@ -239,7 +241,7 @@ window.CV = {
   langues: ['Français · natif', 'Anglais · courant'],
 
   contact: [
-    { label: 'email', value: 'odilon.corby@proton.me', href: 'mailto:odilon.corby@proton.me' },
+    { label: 'email', value: 'uncoded@odiloncorby.com', href: 'mailto:uncoded@odiloncorby.com' },
     { label: 'projet', value: 'soumettre un projet · demander un devis', href: 'https://boom-coyote-eb6.notion.site/365016bed2dc800685faef4e72240c21' },
     { label: 'tel', value: '+33 6 50 88 16 22', href: 'tel:+33650881622' },
     { label: 'linkedin', value: 'linkedin.com/in/odiloncorby', href: 'https://www.linkedin.com/in/odiloncorby' },

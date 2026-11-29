@@ -21,23 +21,23 @@ body { font-family: "Geist", system-ui, sans-serif; color: var(--ink); -webkit-p
 .mono { font-family: "Geist Mono", ui-monospace, monospace; }
 
 /* ── colonne gauche ── */
-aside { background: var(--ink); color: var(--paper); padding: 10mm 7mm 8mm; display: flex; flex-direction: column; gap: 4.6mm; }
-.photo { width: 100%; aspect-ratio: 1 / 0.86; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.05); display: block; }
+aside { background: var(--ink); color: var(--paper); padding: 8mm 7mm 7mm; display: flex; flex-direction: column; gap: 3mm; }
+.photo { width: 100%; aspect-ratio: 1 / 0.62; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.05); display: block; }
 .id .brand { font: 8pt "Geist Mono", monospace; color: var(--signal); letter-spacing: .04em; }
 .id .brand::after { content: "_"; animation: none; }
 .id h1 { font: 24pt/0.95 "VG5000", serif; font-weight: 400; margin: 2.2mm 0 2mm; letter-spacing: -.01em; }
 .id .role { font: 8.2pt/1.35 "Geist Mono", monospace; color: var(--paper); opacity: .9; }
-.blk h2 { font: 7pt "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .12em; color: var(--signal); margin-bottom: 2mm; font-weight: 500; }
-.blk p, .blk li { font: 7.6pt/1.5 "Geist Mono", monospace; color: var(--paper); list-style: none; }
+.blk h2 { font: 7pt "Geist Mono", monospace; text-transform: uppercase; letter-spacing: .12em; color: var(--signal); margin-bottom: 1.6mm; font-weight: 500; }
+.blk p, .blk li { font: 7.4pt/1.4 "Geist Mono", monospace; color: var(--paper); list-style: none; }
 .blk .dim { color: var(--muted-dark); }
 .blk a { color: var(--paper); text-decoration: none; }
 .tags { display: flex; flex-wrap: wrap; gap: .6mm 2.4mm; }
-.tags span { font: 7.4pt/1.5 "Geist Mono", monospace; color: var(--paper); }
+.tags span { font: 7pt/1.45 "Geist Mono", monospace; color: var(--paper); }
 .tags span::before { content: "["; color: var(--muted-dark); margin-right: .8mm; }
 .tags span::after { content: "]"; color: var(--muted-dark); margin-left: .8mm; }
 .qrbox { margin-top: auto; display: flex; align-items: flex-end; gap: 3mm; }
 .qrbox .qrwrap { background: var(--paper); padding: 1.6mm; line-height: 0; }
-.qr { width: 17mm; height: 17mm; display: block; }
+.qr { width: 15mm; height: 15mm; display: block; }
 .qrbox p { font: 7pt/1.45 "Geist Mono", monospace; color: var(--muted-dark); }
 .qrbox p b { color: var(--signal); font-weight: 500; }
 
@@ -88,14 +88,18 @@ section { margin-top: 5mm; }
       <ul>
         <li>Paris, FR · +10 ans</li>
         <li><a href="tel:+33650881622">+33 6 50 88 16 22</a></li>
-        <li><a href="mailto:odilon.corby@proton.me">odilon.corby@proton.me</a></li>
+        <li><a href="mailto:uncoded@odiloncorby.com">uncoded@odiloncorby.com</a></li>
         <li><a href="https://www.linkedin.com/in/odiloncorby">linkedin.com/in/odiloncorby</a></li>
         <li><a href="https://odiloncorby.com/?ref=cv">odiloncorby.com</a></li>
       </ul>
     </div>
     <div class="blk">
       <h2>No-code · IA · Automation</h2>
-      <div class="tags"><span>Claude Code</span><span>Codex</span><span>Notion</span><span>Airtable</span><span>Make</span><span>API &amp; MCP</span><span>GitHub</span><span>Cloudflare</span><span>WordPress</span></div>
+      <div class="tags"><span>Claude Code</span><span>Codex</span><span>Hermes</span><span>Ollama</span><span>Notion</span><span>Obsidian</span><span>Airtable</span><span>Softr</span><span>Make</span><span>Claude Design</span><span>Excalidraw</span><span>Mermaid</span><span>API &amp; MCP</span><span>GitHub</span><span>Cloudflare</span><span>WordPress</span></div>
+    </div>
+    <div class="blk">
+      <h2>Conception produit</h2>
+      <div class="tags"><span>Cadrage</span><span>User stories</span><span>Wireframes</span><span>Parcours BPMN</span><span>Modélisation de données (ERD)</span></div>
     </div>
     <div class="blk">
       <h2>Stratégie éditoriale</h2>

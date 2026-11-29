@@ -498,7 +498,7 @@
 
     sudo: { desc: 'sudo', run: (arg) => {
       if ((arg || '').trim() === 'hire-me') {
-        setTimeout(() => { location.href = 'mailto:odilon.corby@proton.me?subject=' + encodeURIComponent('Prenons contact — via odilon.uncoded'); }, R ? 0 : 900);
+        setTimeout(() => { location.href = 'mailto:uncoded@odiloncorby.com?subject=' + encodeURIComponent('Prenons contact — via odilon.uncoded'); }, R ? 0 : 900);
         return out(`<span class="dim">[sudo] mot de passe pour visiteur :</span> ********\n<span class="ok">✔ accès accordé.</span> ouverture de votre messagerie…`.replace('\n', '<br>'));
       }
       glitchAll(300);
