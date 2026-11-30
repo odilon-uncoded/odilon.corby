@@ -21,8 +21,8 @@ body { font-family: "Geist", system-ui, sans-serif; color: var(--ink); -webkit-p
 .mono { font-family: "Geist Mono", ui-monospace, monospace; }
 
 /* ── colonne gauche ── */
-aside { background: var(--ink); color: var(--paper); padding: 8mm 7mm 7mm; display: flex; flex-direction: column; gap: 3mm; }
-.photo { width: 100%; aspect-ratio: 1 / 0.62; object-fit: cover; object-position: 50% 38%; filter: grayscale(1) contrast(1.05); display: block; }
+aside { background: var(--ink); color: var(--paper); padding: 9mm 7mm 8mm; display: flex; flex-direction: column; gap: 4.4mm; }
+.photo { width: 100%; aspect-ratio: 1 / 0.8; object-fit: cover; object-position: 50% 38%; filter: grayscale(1) contrast(1.05); display: block; }
 .id .brand { font: 8pt "Geist Mono", monospace; color: var(--signal); letter-spacing: .04em; }
 .id .brand::after { content: "_"; animation: none; }
 .id h1 { font: 24pt/0.95 "VG5000", serif; font-weight: 400; margin: 2.2mm 0 2mm; letter-spacing: -.01em; }
@@ -31,13 +31,14 @@ aside { background: var(--ink); color: var(--paper); padding: 8mm 7mm 7mm; displ
 .blk p, .blk li { font: 7.4pt/1.4 "Geist Mono", monospace; color: var(--paper); list-style: none; }
 .blk .dim { color: var(--muted-dark); }
 .blk a { color: var(--paper); text-decoration: none; }
+.blk .dim a { color: var(--muted-dark); }
 .tags { display: flex; flex-wrap: wrap; gap: .6mm 2.4mm; }
-.tags span { font: 7pt/1.45 "Geist Mono", monospace; color: var(--paper); }
+.tags span { font: 7.2pt/1.5 "Geist Mono", monospace; color: var(--paper); }
 .tags span::before { content: "["; color: var(--muted-dark); margin-right: .8mm; }
 .tags span::after { content: "]"; color: var(--muted-dark); margin-left: .8mm; }
 .qrbox { margin-top: auto; display: flex; align-items: flex-end; gap: 3mm; }
 .qrbox .qrwrap { background: var(--paper); padding: 1.6mm; line-height: 0; }
-.qr { width: 15mm; height: 15mm; display: block; }
+.qr { width: 17mm; height: 17mm; display: block; }
 .qrbox p { font: 7pt/1.45 "Geist Mono", monospace; color: var(--muted-dark); }
 .qrbox p b { color: var(--signal); font-weight: 500; }
 
@@ -61,7 +62,9 @@ section { margin-top: 5mm; }
 .job .dates { font: 7.4pt "Geist Mono", monospace; color: var(--signal-ink); white-space: nowrap; }
 .job p { grid-column: 1 / -1; font-size: 8pt; line-height: 1.45; color: #2a2926; margin-top: 1.2mm; }
 
-.cases { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; }
+.cases { display: grid; grid-template-columns: 1fr; gap: 3.2mm; }
+.case { display: grid; grid-template-columns: 1fr 50mm; column-gap: 6mm; align-items: start; }
+.cside { padding-top: 4.2mm; }
 .case { border-top: 1px solid var(--ink); padding-top: 2mm; }
 .case .meta { font: 6.6pt "Geist Mono", monospace; color: var(--signal-ink); text-transform: uppercase; letter-spacing: .06em; }
 .case h3 { font-size: 9.4pt; font-weight: 600; margin: .8mm 0 1mm; }
@@ -90,41 +93,36 @@ section { margin-top: 5mm; }
         <li><a href="tel:+33650881622">+33 6 50 88 16 22</a></li>
         <li><a href="mailto:uncoded@odiloncorby.com">uncoded@odiloncorby.com</a></li>
         <li><a href="https://www.linkedin.com/in/odiloncorby">linkedin.com/in/odiloncorby</a></li>
+        <li><a href="https://github.com/odilon-uncoded">github.com/odilon-uncoded</a></li>
         <li><a href="https://odiloncorby.com/?ref=cv">odiloncorby.com</a></li>
       </ul>
     </div>
     <div class="blk">
       <h2>Stack</h2>
-      <div class="tags"><span>Claude Code</span><span>Codex</span><span>Hermes</span><span>Ollama</span><span>Notion</span><span>Obsidian</span><span>Airtable</span><span>Softr</span><span>Make</span><span>Claude Design</span><span>Excalidraw</span><span>Mermaid</span><span>API &amp; MCP</span><span>GitHub</span><span>Cloudflare</span><span>WordPress</span></div>
+      <div class="tags"><span>Claude Code</span><span>Hermes</span><span>Notion</span><span>Airtable</span><span>Softr</span><span>Make</span><span>Claude Design</span><span>Mermaid</span><span>API &amp; MCP</span><span>Cloudflare</span></div>
     </div>
     <div class="blk">
       <h2>Conception produit</h2>
-      <div class="tags"><span>Cadrage</span><span>User stories</span><span>Wireframes</span><span>Parcours BPMN</span><span>Modélisation de données (ERD)</span></div>
+      <div class="tags"><span>Cadrage</span><span>User stories</span><span>Wireframes</span><span>Parcours BPMN</span><span>ERD</span></div>
     </div>
     <div class="blk">
-      <h2>Stratégie éditoriale</h2>
-      <div class="tags"><span>Récit de marque</span><span>Ligne éditoriale</span><span>Relations presse</span><span>Management</span></div>
-    </div>
-    <div class="blk">
-      <h2>Production &amp; diffusion</h2>
-      <div class="tags"><span>Social media</span><span>Newsletters</span><span>CMS</span><span>Adobe Suite</span><span>Vidéo</span><span>Budget</span><span>Reporting</span></div>
+      <h2>Communication</h2>
+      <div class="tags"><span>Récit de marque</span><span>Relations presse</span><span>Management</span><span>Social media</span><span>Newsletters</span></div>
     </div>
     <div class="blk">
       <h2>Formation · Langues</h2>
       <ul>
-        <li>Uncode School · Product Builder No-Code &amp; IA</li>
-        <li class="dim">Titre RNCP · en cours · certification prévue juin 2027</li>
-        <li>Master Communication · 2015</li>
-        <li class="dim">Cesacom / Cergy</li>
-        <li>BTS Communication · 2012</li>
-        <li class="dim">CFA SACEF</li>
-        <li style="margin-top:1.4mm">Français natif · Anglais courant</li>
+        <li>Uncode School</li>
+        <li class="dim">Product Builder · RNCP 2027</li>
+        <li>Master Com. · 2015</li>
+        <li>BTS Com. · 2012</li>
+        <li style="margin-top:1.4mm">FR natif · EN courant</li>
       </ul>
     </div>
     <div class="blk">
       <h2>Side project</h2>
-      <p>Production musicale · techno, ambient, drum &amp; bass</p>
-      <p class="dim">odilonwav.bandcamp.com</p>
+      <p>Musique électronique</p>
+      <p class="dim"><a href="https://odilonwav.bandcamp.com/">odilonwav.bandcamp.com</a></p>
     </div>
     <div class="qrbox">
       <div class="qrwrap">
@@ -142,7 +140,7 @@ section { margin-top: 5mm; }
       <div class="sh"><span class="idx">01</span><h2>Parcours</h2><span class="rule"></span></div>
       <div class="job">
         <div><h3>Responsable Communication &amp; Innovation Digitale</h3><div class="org">La Lune Rousse · Ground Control · Paris<span class="kw">// rayonnement</span></div></div>
-        <div class="dates">2023 — en poste</div>
+        <div class="dates">2023 — 2026</div>
         <p>Stratégie 360° et production éditoriale multi-format. Conception des outils internes du service : un Notion OS (événements, publications, validation), des pipelines vers le site et la newsletter, un agenda web qui se met à jour seul. Direction du récit, relations presse, management d'équipe, réseaux, newsletters, vidéo et podcast.</p>
       </div>
       <div class="job">
@@ -166,30 +164,36 @@ section { margin-top: 5mm; }
       <div class="sh"><span class="idx">02</span><h2>Produits</h2><span class="rule"></span></div>
       <div class="cases">
         <div class="case">
-          <div class="meta">PWA · accompagnement naissance</div>
-          <h3>naïko</h3>
-          <p>Les cours et les livres s'adressent à la personne qui accouche. naïko donne à celle qui l'accompagne des repères utilisables dans l'instant, hors ligne et sans compte.</p>
-          <div class="impact"><span>Testée sur 2 naissances réelles</span><span>1 700 visites · 33 configurations terminées</span></div>
-          <div class="link">→ naiko.app</div>
+          <div class="cbody">
+            <div class="meta">PWA · accompagnement naissance</div>
+            <h3>naïko</h3>
+            <p>Les cours et les livres s'adressent à la personne qui accouche. naïko donne à celle qui l'accompagne des repères utilisables dans l'instant, hors ligne et sans compte.</p>
+          </div>
+          <div class="cside">
+            <div class="impact"><span>Testée sur 2 naissances réelles</span><span>1 700 visites · 33 configurations terminées</span></div>
+            <div class="link">→ naiko.app</div>
+          </div>
         </div>
         <div class="case">
-          <div class="meta">PWA · Ground Control</div>
-          <h3>Festival des Médias Indépendants</h3>
-          <p>Un programme qui bouge jusqu'à la dernière minute : une PWA temps réel alimentée par Notion, que l'équipe met à jour sans redéployer.</p>
-          <div class="impact"><span>Programme corrigé en direct depuis Notion</span><span>Livrée en 7 jours, seul, sans budget</span></div>
-          <div class="link">→ fmiapp.pages.dev</div>
+          <div class="cbody">
+            <div class="meta">Notion × Make × WordPress · La Lune Rousse</div>
+            <h3>Notion OS + automations</h3>
+            <p>Des infos d'événements éparpillées entre mails et SharePoint : une source de vérité commune, de l'info brute à la publication, avec une étape de validation. Le site et la newsletter se construisent ensuite seuls depuis Notion.</p>
+          </div>
+          <div class="cside">
+            <div class="impact"><span>319 événements · 305 publications centralisés</span><span>≈ 27 h gagnées en une saison (15 min × 110 événements suivis)</span><span>3 utilisateurs, toujours en service après mon départ</span></div>
+          </div>
         </div>
         <div class="case">
-          <div class="meta">Operating system · La Lune Rousse</div>
-          <h3>Notion OS : service communication</h3>
-          <p>Des infos d'événements éparpillées entre mails et SharePoint : une source de vérité commune, de l'info brute à la publication, avec une étape de validation.</p>
-          <div class="impact"><span>6 statuts, de l'info brute à la publication</span><span>Newsletter générée depuis Notion jusqu'au BAT</span></div>
-        </div>
-        <div class="case">
-          <div class="meta">Notion × Make × WordPress</div>
-          <h3>Automations</h3>
-          <p>La page Programmation du site se construit seule à partir des fiches événement ; la programmation complète d'un festival publiée d'un coup depuis Notion.</p>
-          <div class="impact"><span>≈ 1 h gagnée par semaine</span><span>Toute la prog du FMI publiée en un batch</span></div>
+          <div class="cbody">
+            <div class="meta">PWA · Ground Control</div>
+            <h3>Festival des Médias Indépendants</h3>
+            <p>Un programme qui bouge jusqu'à la dernière minute : une PWA temps réel alimentée par Notion, que l'équipe met à jour sans redéployer.</p>
+          </div>
+          <div class="cside">
+            <div class="impact"><span>Programme corrigé en direct depuis Notion</span><span>Livrée en 7 jours, seul, sans budget</span></div>
+            <div class="link">→ fmiapp.pages.dev</div>
+          </div>
         </div>
       </div>
     </section>

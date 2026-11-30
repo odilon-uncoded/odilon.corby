@@ -17,7 +17,7 @@ window.CV = {
 
   parcours: [
     {
-      dates: '2023 — En poste',
+      dates: '2023 — 2026',
       org: 'La Lune Rousse · Ground Control · Paris',
       role: 'Responsable Communication & Innovation Digitale',
       keyword: 'Rayonnement',
@@ -78,7 +78,7 @@ window.CV = {
       title: 'Notion OS : service communication',
       meta: 'Operating system · La Lune Rousse · Ground Control',
       teaser: "Des infos d'événements éparpillées entre mails, pièces jointes et SharePoint : une source de vérité commune, de l'info brute à la publication.",
-      impact: ["6 statuts, de l'info brute à la publication", "Newsletter générée depuis Notion jusqu'au BAT"],
+      impact: ["319 événements · 305 publications centralisés", "≈ 27 h gagnées en une saison (15 min × 110 événements suivis)", "3 utilisateurs, toujours en service après mon départ"],
       flow: {
         alt: "Workflow d'un événement dans le Notion OS : info brute reçue, traitement éditorial, validé com, puis production vers le site (Notion, Make, WordPress), la newsletter (Notion, JSON, Brevo) et les réseaux (calendrier éditorial), puis publié et archive",
         lines: [
@@ -245,6 +245,7 @@ window.CV = {
     { label: 'projet', value: 'soumettre un projet · demander un devis', href: 'https://boom-coyote-eb6.notion.site/365016bed2dc800685faef4e72240c21' },
     { label: 'tel', value: '+33 6 50 88 16 22', href: 'tel:+33650881622' },
     { label: 'linkedin', value: 'linkedin.com/in/odiloncorby', href: 'https://www.linkedin.com/in/odiloncorby' },
+    { label: 'github', value: 'github.com/odilon-uncoded', href: 'https://github.com/odilon-uncoded' },
     { label: 'bandcamp', value: 'odilonwav.bandcamp.com', href: 'https://odilonwav.bandcamp.com/' }
   ]
 };
