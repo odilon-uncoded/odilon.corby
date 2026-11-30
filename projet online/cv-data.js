@@ -138,7 +138,7 @@ window.CV = {
       title: 'Automations',
       meta: 'Notion × Make × WordPress · Ground Control',
       teaser: "La page Programmation du site se construit seule ; la programmation d'un festival publiée d'un coup depuis Notion.",
-      impact: ['≈ 1 h gagnée par semaine', 'Toute la prog du FMI publiée en un batch'],
+      impact: ['Agenda tenu sans supervision pendant mon congé paternité', 'Toute la prog du FMI publiée en un batch'],
       flow: {
         alt: 'Schéma : en MVP, Make crée en batch les pages projet WordPress depuis la base Notion ; en production, la page Programmation se construit seule à partir des pages projet',
         lines: [
@@ -163,7 +163,7 @@ window.CV = {
         "En MVP : un pipeline Notion → Make → WordPress qui crée les pages projet avec leurs champs et leur image. Testé sur le festival : toute la programmation publiée d'un coup."
       ],
       resultat: [
-        "L'agenda a tourné pendant mon congé paternité sans supervision : environ 1 h gagnée par semaine. Prochaine étape : étendre le pipeline aux événements courants, déclenché au statut « validé com »."
+        "L'agenda a tourné sans supervision pendant mon congé paternité : la page Programmation ne demande plus de mise à jour à la main. Piste laissée à l'équipe à mon départ : étendre le pipeline aux événements courants, déclenché au statut « validé com »."
       ],
       stack: ['Notion', 'Make', 'WordPress', 'ACF', 'Script IA']
     },
